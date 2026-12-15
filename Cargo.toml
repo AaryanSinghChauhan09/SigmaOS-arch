@@ -1,0 +1,24 @@
+[package]
+name = "sigmaos-arch"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS arch — print machine hardware name"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_arch"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "arch"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+pretty_assertions = "1.4"
