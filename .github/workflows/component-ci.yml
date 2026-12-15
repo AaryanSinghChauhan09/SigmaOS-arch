@@ -60,5 +60,7 @@ jobs:
           sudo dpkg -x /tmp/coreutils.deb /opt/gnu94
           echo "/opt/gnu94/usr/bin" >> "$GITHUB_PATH"
 
+      - name: Use GNU coreutils for differential tests
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends --allow-remove-essential coreutils-from-gnu
       - name: Test
         run: cargo test --all-targets
