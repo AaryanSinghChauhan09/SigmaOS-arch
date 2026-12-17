@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - arch(1)-compatible machine hardware name printer
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-arch-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
