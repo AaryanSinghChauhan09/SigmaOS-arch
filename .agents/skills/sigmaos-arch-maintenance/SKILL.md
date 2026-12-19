@@ -1,6 +1,6 @@
 ---
 name: sigmaos-arch-maintenance
-description: Maintain SigmaOS-arch (sigmaos): arch(1)-compatible machine hardware name printer
+description: "Maintain SigmaOS-arch (sigmaos): arch(1)-compatible machine hardware name printer"
 ---
 
 # SigmaOS-arch Maintenance & Parity Skill
