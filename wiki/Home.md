@@ -4,7 +4,7 @@ arch(1)-compatible machine hardware name printer
 
 ## Overview
 
-`SigmaOS-arch` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-arch` — arch(1)-compatible machine hardware name printer. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
