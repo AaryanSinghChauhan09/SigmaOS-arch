@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  arch
+- Provides:  `arch`
 - Depends on:
 - Interconnect hook: `tools-sigmaos.sh`
 
