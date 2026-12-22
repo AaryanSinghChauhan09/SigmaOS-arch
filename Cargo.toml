@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS arch — print machine hardware name"
+description = "arch(1)-compatible machine hardware name printer"
 license = "GPL-3.0-or-later"
 publish = false
 
