@@ -6,6 +6,7 @@ rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "arch(1)-compatible machine hardware name printer"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-arch"
 publish = false
 
 [lib]
